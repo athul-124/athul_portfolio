@@ -1,0 +1,51 @@
+ATHUL KRISHNA M B  
+Full Stack Data Scientist | Product Engineer  
++91 8075769986   |  athulkrishnamb3@gmail.com   |  athul.dev  
+India  |  Open to Relocate  
+P RO F E SS IO N A L  S U M M A RY  
+Data Science undergraduate with a product engineering background. Experienced in building and deploying 
+end-to-end AI solutions, from training Python models to shipping React -based full -stack applications. Proven 
+track record of developing automated financial tools and multi -tenant AI architectures. Seeking to leverage 
+"founder -mindset" and technical agility in a Data Science or Full Stack role.  
+E N GI NE E R IN G  VE N T U RE S  
+SlotDrop / Creator Marketplace (Micro -SaaS)  
+Tech: React, Supabase, Stripe, Edge Functions  
+•  Developed a specialized creator marketplace to streamline ad inventory management, reducing manual 
+booking time by 90% for content creators.  
+•  Engineered a real -time booking engine using Supabase Edge Functions to handle concurrent requests and 
+prevent double -booking.  
+•  Built a production -grade React frontend with instant payment integration (Stripe), delivering a seamless 
+checkout experience for brands.  
+Universal AI / WhatsApp Automation Engine  
+Tech: Python, FastAPI, Redis, Multi -tenancy Architecture  
+•  Architected a scalable, multi -tenant backend system capable of serving unlimited concurrent WhatsApp AI 
+clients.  
+•  Implemented FastAPI for high -performance asynchronous endpoints, reducing response latency for real -
+time user interactions.  
+•  Designed the system with a "deploy -first" mindset, ensuring 100% scalability for potential SaaS expansion.  
+Lakshmi AI / Retail Sales Assistant  
+Tech: Python, OpenAI, Real -time Data APIs  
+•  Built an industry -specific AI assistant for jewellery retailers that handles customer queries in mixed 
+languages (Manglish) using RAG.  
+•  Integrated real -time gold rate APIs to provide accurate, live pricing during conversations, directly driving 
+sales conversions.  
+P RO F E SS IO N A L  E X P E RI E NC E  
+Software Development Intern | HireFlex Global  December 2025 - Present  
+Software company specializing in HR tech solutions.  
+Data Analyst Intern | Inker Robotics  April 2025 - May 2025  
+•  Spearheaded data -driven market research using Python scripting to identify key adoption barriers in the 
+robotics sector.  
+•  Analyzed 3,700+ survey responses, translating raw data into actionable strategic insights for the product 
+roadmap.  
+•  Collaborated with cross -functional teams to visualize market trends using Power BI, directly influencing 
+executive decision -making.  
+T EC HN I C AL  S KIL L S  
+Core Languages: Python (Advanced), JavaScript/TypeScript, SQL, Dart  
+Data Science: Pandas, NumPy, Scikit -learn, OCR, RAG Pipelines, LangChain  
+Full Stack: React.js, Next.js, Node.js, FastAPI, Tailwind CSS, Supabase  
+Tools & DevOps: Git, Docker, Vercel, Firebase, Postman  
+E DU C AT I O N  
+B.Voc in Data Science  Expected 2026  
+St. Thomas' College (Autonomous), Thrissur  
+Focus: Machine Learning, Statistical Analysis, Software Engineering  
+Certifications: Alteryx Micro Credential, Generative AI Studio  
