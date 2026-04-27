@@ -85,7 +85,7 @@ const SelectedWork = () => {
   useLayoutEffect(() => {
     const ctx = gsap.context(() => {
       // Simple sharp entrance without any heavy scroll pinning
-      cardRefs.current.forEach((card, i) => {
+      cardRefs.current.forEach((card) => {
         gsap.fromTo(
           card,
           { y: 30, opacity: 0 },
