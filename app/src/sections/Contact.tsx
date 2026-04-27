@@ -88,10 +88,10 @@ const Contact = () => {
           {/* Left Column - Info */}
           <div ref={leftRef}>
             <h2 className="font-heading text-4xl md:text-5xl font-semibold text-offwhite mb-4">
-              Contact
+              Let's Connect
             </h2>
             <p className="text-offwhite/60 text-lg mb-8 leading-relaxed">
-              If you care about shipping real AI systems — we'll get along.
+              If you care about shipping real AI systems and need someone who understands both the code and the business layer — let's talk.
             </p>
 
             {/* Contact Details */}
@@ -131,6 +131,17 @@ const Contact = () => {
                   <p className="text-offwhite">Thrissur, Kerala <span className="text-offwhite/50">· Open to relocate</span></p>
                 </div>
               </div>
+            </div>
+
+            {/* Availability Badge */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-lime/10 border border-lime/30 mb-6">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-lime"></span>
+              </span>
+              <span className="text-lime text-xs font-mono uppercase tracking-wider">
+                Available for founding roles · Graduating March 2026
+              </span>
             </div>
 
             {/* Social Links */}
@@ -201,7 +212,7 @@ const Contact = () => {
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
-                  placeholder="Tell me about your project..."
+                  placeholder="Tell me about the role or project..."
                   rows={5}
                   required
                   className="w-full px-4 py-3 rounded-xl bg-offwhite/5 border border-offwhite/10 text-offwhite placeholder:text-offwhite/30 focus:outline-none focus:border-lime/50 transition-colors resize-none"

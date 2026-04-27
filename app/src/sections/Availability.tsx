@@ -1,7 +1,7 @@
 import { useRef, useLayoutEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Briefcase } from 'lucide-react';
+import { Briefcase, ArrowRight } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -58,6 +58,13 @@ const Availability = () => {
     return () => ctx.revert();
   }, []);
 
+  const scrollToContact = () => {
+    const element = document.getElementById('contact');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section
       ref={sectionRef}
@@ -72,31 +79,38 @@ const Availability = () => {
         <div className="absolute top-6 right-6">
           <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lime text-dark text-xs font-mono uppercase tracking-wider">
             <Briefcase className="w-3 h-3" />
-            Available
+            Open to Founding Roles
           </span>
         </div>
 
         {/* Banner Text */}
-        <div className="text-center space-y-4">
+        <div className="text-center space-y-4 px-6">
           <div
             ref={(el) => { textRefs.current[0] = el; }}
-            className="font-heading text-[clamp(2rem,6vw,4.5rem)] font-bold text-dark"
+            className="font-heading text-[clamp(1.8rem,5vw,4rem)] font-bold text-dark"
           >
             Available for hire
           </div>
           <div
             ref={(el) => { textRefs.current[1] = el; }}
-            className="font-heading text-[clamp(1.5rem,4vw,3rem)] font-semibold text-dark/80"
+            className="font-heading text-[clamp(1.2rem,3vw,2.5rem)] font-semibold text-dark/80"
           >
-            Available for new opportunities
+            High-intensity remote & on-site roles
           </div>
           <div
             ref={(el) => { textRefs.current[2] = el; }}
-            className="pt-4"
+            className="pt-4 flex flex-col items-center gap-4"
           >
             <p className="font-mono text-sm text-graytext uppercase tracking-[0.12em]">
-              Open to full-time roles and contract work.
+              Graduating March 2026 · Equity-first mindset
             </p>
+            <button
+              onClick={scrollToContact}
+              className="accent-pill group"
+            >
+              Get in Touch
+              <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+            </button>
           </div>
         </div>
       </div>

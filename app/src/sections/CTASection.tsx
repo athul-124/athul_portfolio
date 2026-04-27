@@ -1,7 +1,7 @@
 import { useRef, useLayoutEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Mail, FileText } from 'lucide-react';
+import { Mail, FileText, ArrowRight } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -72,15 +72,32 @@ const CTASection = () => {
         {/* Heading */}
         <h2
           ref={headingRef}
-          className="font-heading text-[clamp(2.5rem,6vw,5rem)] font-light tracking-tight text-white mb-6"
+          className="font-heading text-[clamp(2rem,5vw,4rem)] font-light tracking-tight text-white mb-4"
         >
-          <span className="text-white/70">Let's Work</span> <span className="font-semibold text-white">Together</span>
+          <span className="text-white/70">Looking for a founding engineer</span>{' '}
+          <span className="font-semibold text-white">who ships fast?</span>
         </h2>
 
-        {/* Subtext */}
-        <p className="text-white/60 text-[clamp(1rem,1.5vw,1.125rem)] max-w-2xl mb-12 leading-relaxed">
-          Currently open to full-stack / data science roles in India or UAE. Whether you have an enterprise project or a creative vision to bring to life, I'd love to hear from you.
+        {/* Subtext — direct founder-facing copy */}
+        <p className="text-white/60 text-[clamp(0.95rem,1.5vw,1.125rem)] max-w-2xl mb-6 leading-relaxed">
+          I graduate in March 2026 and am currently taking on high-intensity remote roles that demand a mix of high output and equity ownership.
         </p>
+
+        {/* Proof line */}
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-10">
+          <span className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/60 text-xs font-mono">
+            AI Orchestration
+          </span>
+          <span className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/60 text-xs font-mono">
+            Full-Stack Marketplaces
+          </span>
+          <span className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/60 text-xs font-mono">
+            Data Science
+          </span>
+          <span className="px-3 py-1.5 rounded-full bg-lime/10 border border-lime/30 text-lime text-xs font-mono">
+            Open to Equity Roles
+          </span>
+        </div>
 
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row items-center gap-6">
@@ -89,9 +106,10 @@ const CTASection = () => {
             className="flex items-center gap-2 px-8 py-4 rounded-full bg-white text-dark font-medium hover:bg-white/90 hover:scale-[1.02] transition-transform shadow-[0_0_30px_rgba(255,255,255,0.15)]"
           >
             <Mail className="w-5 h-5 opacity-70" />
-            SEND A MESSAGE
+            LET'S CONNECT
+            <ArrowRight className="w-4 h-4 ml-1" />
           </button>
-          
+
           <a
             href="/Athul_Krishna_Resume_ATS.pdf"
             target="_blank"

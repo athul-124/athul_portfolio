@@ -47,7 +47,7 @@ const Footer = () => {
                 athul.
               </p>
               <p className="text-sm text-offwhite/50 max-w-xs">
-                Product Engineer specialized in full-stack AI systems.
+                Product Engineer — AI-native products & full-stack marketplaces.
               </p>
             </div>
           </div>
